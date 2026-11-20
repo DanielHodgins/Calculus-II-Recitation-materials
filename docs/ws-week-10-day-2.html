@@ -23,7 +23,9 @@
 @counter-style ptx-marker-1 { system: extends decimal; prefix: ''; suffix: '. '; }
 @counter-style ptx-marker-2 { system: extends lower-alpha; prefix: ''; suffix: ') '; }
 @counter-style ptx-marker-3 { system: extends lower-alpha; prefix: ''; suffix: '. '; }
-@counter-style ptx-marker-0 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-4 { system: extends lower-alpha; prefix: ''; suffix: '.) '; }
+@counter-style ptx-marker-5 { system: extends lower-alpha; prefix: '('; suffix: ') '; }
+@counter-style ptx-marker-6 { system: extends decimal; prefix: '('; suffix: ') '; }
 </style>
 <script type="module">import { startMathJax } from 'https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/pretext/js/dist/mathjax_startup.js';
 startMathJax({
@@ -61,15 +63,14 @@ eBookConfig.allow_pairs = false;
 eBookConfig.enableScratchAC = false;
 eBookConfig.build_info = "";
 eBookConfig.python3 = null;
-eBookConfig.runestone_version = '8.3.6';
+eBookConfig.runestone_version = '8.4.0';
 eBookConfig.jobehost = '';
 eBookConfig.proxyuri_runs = '';
 eBookConfig.proxyuri_files = '';
 eBookConfig.enable_chatcodes =  false;
 </script>
 <!--*** Runestone Services ***-->
-<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runtime.4beca1fdeed766a2.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-926.5c7038c8ef173faf.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runestone.ebd33f6a21eed414.bundle.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-926.229729d09512acc9.css">
-<link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runestone.9963089870a016c8.css">
+<script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runtime.7e2ee203f2ecd6c8.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-23.7d27cb317c36911a.bundle.js"></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runestone.35a40fea06647cf2.bundle.js"></script><link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/prefix-runestone.7062ede5334282a6.css">
 <script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/pretext/js/dist/lti_iframe_resizer.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/lunr.js/2.3.9/lunr.min.js" integrity="sha512-4xUl/d6D6THrAnXAwGajXkoWaeMNwEKK4iNfq5DotEbLPAfk6FSxSP3ydNxqDgCw1c/0Z1Jg6L8h2j+++9BZmg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script><script src="lunr-pretext-search-index.js" async=""></script><script src="https://cdn.jsdelivr.net/gh/PreTeXtBook/html-static@2.56/dist/_static/pretext/js/dist/pretext_search.js"></script><!--knowl.js code controls Sage Cells within knowls--><script>sagecellEvalName='Evaluate (Sage)';
 </script>
 </head>
@@ -164,15 +165,14 @@ eBookConfig.enable_chatcodes =  false;
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-10-day-1.html" class="internal"><span class="codenumber">16</span> <span class="title">Week 10: Series</span></a></div></li>
 <li class="toc-item toc-worksheet active"><div class="toc-title-box"><a href="ws-week-10-day-2.html" class="internal"><span class="codenumber">17</span> <span class="title">Week 10: Integral Test</span></a></div></li>
 <li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-11-day-1.html" class="internal"><span class="codenumber">18</span> <span class="title">Week 11: Comparison Test</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-11-day-2.html" class="internal"><span class="codenumber">19</span> <span class="title">Week 11 day 2</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-12-day-1.html" class="internal"><span class="codenumber">20</span> <span class="title">Week 12: Alternating Series and Absolute Convergence</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-12-day-2.html" class="internal"><span class="codenumber">21</span> <span class="title">Week 12: Ratio and Root Test</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-13-day-1.html" class="internal"><span class="codenumber">22</span> <span class="title">Week 13: Power Series</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-13-day-2.html" class="internal"><span class="codenumber">23</span> <span class="title">Week 13: Functions as Power Series</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-14-day-1.html" class="internal"><span class="codenumber">24</span> <span class="title">Week 14: Taylor and Maclaurin Series</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-14-day-2.html" class="internal"><span class="codenumber">25</span> <span class="title">Week 14 day 2</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-15-day-1.html" class="internal"><span class="codenumber">26</span> <span class="title">Week 15: Polar Coordinates</span></a></div></li>
-<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-15-day-2.html" class="internal"><span class="codenumber">27</span> <span class="title">Week 15: Calculus of Polar Coordinates</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-12-day-1.html" class="internal"><span class="codenumber">19</span> <span class="title">Week 12: Alternating Series and Absolute Convergence</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-12-day-2.html" class="internal"><span class="codenumber">20</span> <span class="title">Week 12: Ratio and Root Test</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-13-day-1.html" class="internal"><span class="codenumber">21</span> <span class="title">Week 13: Power Series</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-13-day-2.html" class="internal"><span class="codenumber">22</span> <span class="title">Week 13: Functions as Power Series</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-14-day-1.html" class="internal"><span class="codenumber">23</span> <span class="title">Week 14: Taylor and Maclaurin Series</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-14-day-2.html" class="internal"><span class="codenumber">24</span> <span class="title">Week 14 day 2</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-15-day-1.html" class="internal"><span class="codenumber">25</span> <span class="title">Week 15: Polar Coordinates</span></a></div></li>
+<li class="toc-item toc-worksheet"><div class="toc-title-box"><a href="ws-week-15-day-2.html" class="internal"><span class="codenumber">26</span> <span class="title">Week 15: Calculus of Polar Coordinates</span></a></div></li>
 </ul></nav></div>
 <main class="ptx-main"><div id="ptx-content" class="ptx-content">
 <div class="print-preview-header">
@@ -294,7 +294,7 @@ eBookConfig.enable_chatcodes =  false;
 <div class="para" id="ws-week-10-day-2-4-1-1-1">Use the Integral Test to determine whether each series converges or diverges. Verify that the conditions of the test are satisfied, and evaluate the corresponding improper integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-4-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-4-1-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-4-1-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-4-1-1-2-1">
 <li id="ws-week-10-day-2-4-1-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-4-1-1-2-1-1-1">
 <span class="process-math">\(\displaystyle \displaystyle\sum_{n=1}^{\infty}\frac{1}{n^3}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-4-1-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -371,7 +371,7 @@ f'(x)=\frac{1-x^2}{(x^2+1)^2}\leq 0
 <div class="para" id="ws-week-10-day-2-4-2-1-1">Determine whether the following series converges or diverges. Explain your reasoning. You may use any appropriate test.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-4-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-4-2-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-4-2-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-4-2-1-2-1">
 <li id="ws-week-10-day-2-4-2-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-4-2-1-2-1-1-1">
 <span class="process-math">\(\displaystyle \displaystyle\sum_{n=1}^{\infty}\frac{1}{\sqrt{n^2+1}}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-4-2-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -446,7 +446,7 @@ f'(x)=\frac{1-x^2}{(x^2+1)^2}\leq 0
 <div class="para" id="ws-week-10-day-2-5-2-1-1">For each series, explain whether the Integral Test applies directly. If it does not, identify which condition fails.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-5-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-5-2-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-5-2-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-5-2-1-2-1">
 <li id="ws-week-10-day-2-5-2-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-5-2-1-2-1-1-1">
 <span class="process-math">\(\displaystyle \displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-5-2-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -503,7 +503,7 @@ f'(x)=\frac{1-x^2}{(x^2+1)^2}\leq 0
 <div class="para" id="ws-week-10-day-2-5-3-1-1">Find all values of <span class="process-math">\(p\)</span> for which the series converges. Justify your answer using the Integral Test.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-5-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-5-3-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-5-3-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-5-3-1-2-1">
 <li id="ws-week-10-day-2-5-3-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-5-3-1-2-1-1-1">
 <span class="process-math">\(\displaystyle \displaystyle\sum_{n=1}^{\infty}\frac{1}{n^p}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-5-3-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
@@ -708,7 +708,7 @@ R_N\leq\int_N^\infty
 =\left[-\frac{1}{x}\right]_1^\infty=1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-7-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-7-1-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-7-1-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-7-1-1-2-1">
 <li id="ws-week-10-day-2-7-1-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-7-1-1-2-1-1-1">Explain why the integral must be evaluated as an improper integral.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-7-1-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
@@ -753,7 +753,7 @@ R_N\leq\int_N^\infty
 <div class="para" id="ws-week-10-day-2-7-2-1-1">Consider the series <span class="process-math">\(\displaystyle\sum_{n=1}^{\infty}\frac{1}{n^2+1}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-7-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div> 
 <div class="para logical" id="ws-week-10-day-2-7-2-1-2">
-<ol class="lower-alpha" style="list-style: ptx-marker-0;" id="ws-week-10-day-2-7-2-1-2-1">
+<ol class="lower-alpha" style="list-style: ptx-marker-5;" id="ws-week-10-day-2-7-2-1-2-1">
 <li id="ws-week-10-day-2-7-2-1-2-1-1">
 <div class="para" id="ws-week-10-day-2-7-2-1-2-1-1-1">Use the Integral Test to establish convergence.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#ws-week-10-day-2-7-2-1-2-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
